@@ -89,11 +89,7 @@
       add('p','Вы здесь · Мотель «Луна Койота». Другие маршруты пока недоступны.')
       choice('Осмотреться',inspect)
     }],
-    character:['Персонаж',()=>{
-      add('p','Кай · Уровень '+state.level+' · Опыт '+state.xp+' / 4800')
-      add('p','Бодрость '+state.energy+'%. В отдельном бою за Stel осталось '+p+' из '+pm+' HP.')
-      choice('Показатели Кая',()=>edit(['level','xp','energy']))
-    }],
+    character:['Герой'],
     equipment:['Экипировка',()=>{
       add('p','Боевой запас Stel · аптечки '+h+' / 3. Смена снаряжения пока недоступна.')
       choice('К бою с Хансеном',battle)
@@ -117,7 +113,7 @@
       for(const entry of Array.from(el('log').children).slice(0,8)) add('p',entry.textContent)
     }],
     settings:['Настройки',()=>{
-      add('p','ДЕНЬ X · 0.2.0 · Предпросмотр')
+      add('p','ДЕНЬ X · 0.2.1 · Предпросмотр')
       choice('Настроить показатели',()=>edit(Object.keys(initial)))
       choice('Вернуть исходные значения',()=>{
         Object.assign(state,initial)
@@ -127,6 +123,7 @@
     }]
   }
   function show(key) {
+    if (key === 'character') return window.openKai()
     const [label, draw] = sections[key]
     open(label)
     draw()
@@ -144,7 +141,8 @@
     node.onclick = ()=>show(key)
   }
   el('energy').onclick = ()=>edit(['energy'])
-  el('face').onclick = el('profile').onclick = ()=>show('character')
+  el('profile').onclick = ()=>edit(['level','xp','energy'])
+  el('face').onclick = ()=>show('character')
   el('inspect').onclick = inspect
   el('dismiss').onclick = ()=>modal.close()
   el('return').onclick = ()=>{
