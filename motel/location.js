@@ -113,7 +113,11 @@
       for(const entry of Array.from(el('log').children).slice(0,8)) add('p',entry.textContent)
     }],
     settings:['Настройки',()=>{
-      add('p','ДЕНЬ X · 0.2.1 · Предпросмотр')
+      add('p','A Testament of Dust · 0.2.2 · Предпросмотр')
+      choice('Главное меню',()=>{
+        modal.close()
+        window.dispatchEvent(new Event('dust:menu'))
+      })
       choice('Настроить показатели',()=>edit(Object.keys(initial)))
       choice('Вернуть исходные значения',()=>{
         Object.assign(state,initial)
