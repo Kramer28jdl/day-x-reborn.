@@ -1,0 +1,574 @@
+{
+  "portrait_frame": {
+    "path": "ui/portrait_frame.png",
+    "atlas_rect": [
+      8,
+      5,
+      187,
+      188
+    ],
+    "size": [
+      179,
+      183
+    ]
+  },
+  "header_panel": {
+    "path": "ui/header_panel.png",
+    "atlas_rect": [
+      194,
+      5,
+      816,
+      114
+    ],
+    "size": [
+      622,
+      109
+    ]
+  },
+  "xp_sample": {
+    "path": "ui/xp_sample.png",
+    "atlas_rect": [
+      203,
+      126,
+      809,
+      199
+    ],
+    "size": [
+      606,
+      73
+    ]
+  },
+  "ammo": {
+    "path": "ui/ammo.png",
+    "atlas_rect": [
+      830,
+      13,
+      1009,
+      96
+    ],
+    "size": [
+      179,
+      83
+    ]
+  },
+  "cash": {
+    "path": "ui/cash.png",
+    "atlas_rect": [
+      1016,
+      13,
+      1183,
+      96
+    ],
+    "size": [
+      167,
+      83
+    ]
+  },
+  "pills": {
+    "path": "ui/pills.png",
+    "atlas_rect": [
+      1187,
+      13,
+      1354,
+      96
+    ],
+    "size": [
+      167,
+      83
+    ]
+  },
+  "water": {
+    "path": "ui/water.png",
+    "atlas_rect": [
+      1359,
+      13,
+      1527,
+      96
+    ],
+    "size": [
+      168,
+      83
+    ]
+  },
+  "star": {
+    "path": "ui/star.png",
+    "atlas_rect": [
+      830,
+      116,
+      1034,
+      182
+    ],
+    "size": [
+      204,
+      66
+    ]
+  },
+  "stamina_sample": {
+    "path": "ui/stamina_sample.png",
+    "atlas_rect": [
+      1047,
+      116,
+      1296,
+      181
+    ],
+    "size": [
+      249,
+      65
+    ]
+  },
+  "health_sample": {
+    "path": "ui/health_sample.png",
+    "atlas_rect": [
+      1307,
+      117,
+      1528,
+      164
+    ],
+    "size": [
+      221,
+      47
+    ]
+  },
+  "blue_sample": {
+    "path": "ui/blue_sample.png",
+    "atlas_rect": [
+      1307,
+      170,
+      1528,
+      211
+    ],
+    "size": [
+      221,
+      41
+    ]
+  },
+  "inventory_window": {
+    "path": "ui/inventory_window.png",
+    "atlas_rect": [
+      8,
+      208,
+      577,
+      715
+    ],
+    "size": [
+      569,
+      507
+    ]
+  },
+  "dialog_panel": {
+    "path": "ui/dialog_panel.png",
+    "atlas_rect": [
+      590,
+      207,
+      1058,
+      464
+    ],
+    "size": [
+      468,
+      257
+    ]
+  },
+  "map_sample": {
+    "path": "ui/map_sample.png",
+    "atlas_rect": [
+      1074,
+      218,
+      1530,
+      621
+    ],
+    "size": [
+      456,
+      403
+    ]
+  },
+  "inspect": {
+    "path": "ui/inspect.png",
+    "atlas_rect": [
+      581,
+      480,
+      879,
+      561
+    ],
+    "size": [
+      298,
+      81
+    ]
+  },
+  "enter": {
+    "path": "ui/enter.png",
+    "atlas_rect": [
+      890,
+      480,
+      1067,
+      561
+    ],
+    "size": [
+      177,
+      81
+    ]
+  },
+  "blank_button": {
+    "path": "ui/blank_button.png",
+    "atlas_rect": [
+      588,
+      660,
+      809,
+      714
+    ],
+    "size": [
+      221,
+      54
+    ]
+  },
+  "small_blank": {
+    "path": "ui/small_blank.png",
+    "atlas_rect": [
+      821,
+      660,
+      914,
+      714
+    ],
+    "size": [
+      93,
+      54
+    ]
+  },
+  "slot_selected": {
+    "path": "ui/slot_selected.png",
+    "atlas_rect": [
+      932,
+      659,
+      1022,
+      740
+    ],
+    "size": [
+      90,
+      81
+    ]
+  },
+  "slot": {
+    "path": "ui/slot.png",
+    "atlas_rect": [
+      1033,
+      659,
+      1123,
+      740
+    ],
+    "size": [
+      90,
+      81
+    ]
+  },
+  "info_panel": {
+    "path": "ui/info_panel.png",
+    "atlas_rect": [
+      1141,
+      640,
+      1527,
+      754
+    ],
+    "size": [
+      386,
+      114
+    ]
+  },
+  "nav_map": {
+    "path": "ui/nav_map.png",
+    "atlas_rect": [
+      10,
+      729,
+      140,
+      878
+    ],
+    "size": [
+      130,
+      149
+    ]
+  },
+  "nav_character": {
+    "path": "ui/nav_character.png",
+    "atlas_rect": [
+      139,
+      729,
+      269,
+      878
+    ],
+    "size": [
+      130,
+      149
+    ]
+  },
+  "nav_equipment": {
+    "path": "ui/nav_equipment.png",
+    "atlas_rect": [
+      269,
+      729,
+      399,
+      878
+    ],
+    "size": [
+      130,
+      149
+    ]
+  },
+  "nav_inventory": {
+    "path": "ui/nav_inventory.png",
+    "atlas_rect": [
+      398,
+      729,
+      528,
+      878
+    ],
+    "size": [
+      130,
+      149
+    ]
+  },
+  "nav_quests": {
+    "path": "ui/nav_quests.png",
+    "atlas_rect": [
+      527,
+      729,
+      657,
+      878
+    ],
+    "size": [
+      130,
+      149
+    ]
+  },
+  "nav_journal": {
+    "path": "ui/nav_journal.png",
+    "atlas_rect": [
+      656,
+      729,
+      786,
+      878
+    ],
+    "size": [
+      130,
+      149
+    ]
+  },
+  "nav_settings": {
+    "path": "ui/nav_settings.png",
+    "atlas_rect": [
+      786,
+      729,
+      916,
+      878
+    ],
+    "size": [
+      130,
+      149
+    ]
+  },
+  "search": {
+    "path": "ui/search.png",
+    "atlas_rect": [
+      586,
+      577,
+      653,
+      645
+    ],
+    "size": [
+      67,
+      68
+    ]
+  },
+  "talk": {
+    "path": "ui/talk.png",
+    "atlas_rect": [
+      668,
+      577,
+      735,
+      645
+    ],
+    "size": [
+      67,
+      68
+    ]
+  },
+  "alert": {
+    "path": "ui/alert.png",
+    "atlas_rect": [
+      749,
+      577,
+      816,
+      645
+    ],
+    "size": [
+      67,
+      68
+    ]
+  },
+  "confirm": {
+    "path": "ui/confirm.png",
+    "atlas_rect": [
+      830,
+      577,
+      897,
+      645
+    ],
+    "size": [
+      67,
+      68
+    ]
+  },
+  "close": {
+    "path": "ui/close.png",
+    "atlas_rect": [
+      911,
+      577,
+      978,
+      645
+    ],
+    "size": [
+      67,
+      68
+    ]
+  },
+  "gear": {
+    "path": "ui/gear.png",
+    "atlas_rect": [
+      991,
+      577,
+      1058,
+      645
+    ],
+    "size": [
+      67,
+      68
+    ]
+  },
+  "back": {
+    "path": "ui/back.png",
+    "atlas_rect": [
+      1070,
+      577,
+      1137,
+      645
+    ],
+    "size": [
+      67,
+      68
+    ]
+  },
+  "item_ammo_box": {
+    "path": "ui/item_ammo_box.png",
+    "atlas_rect": [
+      1138,
+      766,
+      1229,
+      855
+    ],
+    "size": [
+      91,
+      89
+    ]
+  },
+  "item_medkit": {
+    "path": "ui/item_medkit.png",
+    "atlas_rect": [
+      1238,
+      766,
+      1329,
+      855
+    ],
+    "size": [
+      91,
+      89
+    ]
+  },
+  "item_water_bottle": {
+    "path": "ui/item_water_bottle.png",
+    "atlas_rect": [
+      1338,
+      766,
+      1429,
+      855
+    ],
+    "size": [
+      91,
+      89
+    ]
+  },
+  "item_food": {
+    "path": "ui/item_food.png",
+    "atlas_rect": [
+      1438,
+      766,
+      1529,
+      855
+    ],
+    "size": [
+      91,
+      89
+    ]
+  },
+  "item_fuel": {
+    "path": "ui/item_fuel.png",
+    "atlas_rect": [
+      1039,
+      861,
+      1130,
+      943
+    ],
+    "size": [
+      91,
+      82
+    ]
+  },
+  "item_parts": {
+    "path": "ui/item_parts.png",
+    "atlas_rect": [
+      1139,
+      861,
+      1230,
+      943
+    ],
+    "size": [
+      91,
+      82
+    ]
+  },
+  "item_tape": {
+    "path": "ui/item_tape.png",
+    "atlas_rect": [
+      1239,
+      861,
+      1330,
+      943
+    ],
+    "size": [
+      91,
+      82
+    ]
+  },
+  "item_meat": {
+    "path": "ui/item_meat.png",
+    "atlas_rect": [
+      1339,
+      861,
+      1430,
+      943
+    ],
+    "size": [
+      91,
+      82
+    ]
+  },
+  "item_bandage": {
+    "path": "ui/item_bandage.png",
+    "atlas_rect": [
+      1439,
+      861,
+      1530,
+      943
+    ],
+    "size": [
+      91,
+      82
+    ]
+  }
+}

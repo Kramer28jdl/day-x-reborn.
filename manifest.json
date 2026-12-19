@@ -1,9 +1,10 @@
 {
-  "name": "ДЕНЬ X",
-  "short_name": "ДЕНЬ X",
+  "name": "A Testament of Dust",
+  "short_name": "A Testament of Dust",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
+  "orientation": "portrait",
   "display": "fullscreen",
   "background_color": "#151611",
   "theme_color": "#151611",

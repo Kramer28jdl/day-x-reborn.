@@ -1,0 +1,64 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Кай Уокер • День X</title><style>
+*{box-sizing:border-box}body{margin:0;background:#100e0c;color:#f7e7cd;font:15px Arial;display:grid;place-items:center;min-height:100dvh}main{width:min(100%,490px);background:#211c18;box-shadow:0 0 45px black}button{cursor:pointer;background:linear-gradient(#493628,#251e19);color:#ffe6b5;border:1px solid #926e47;border-radius:5px;font:bold 14px Arial;padding:10px;box-shadow:inset 0 0 0 2px #171411}button:active{filter:brightness(1.4)}button:disabled{opacity:.4;cursor:auto}header,footer,section{background:linear-gradient(105deg,#302720,#151312 58%,#31251c);border:2px ridge #866346;padding:9px}header{display:flex;gap:12px;align-items:center}#face{background:url(assets/kai.png) 47.6% 0%/420% auto;width:77px;height:77px;box-shadow:0 0 0 2px #100c0a,inset 0 0 10px #251008}aside{flex:1}summary,article,.items{display:flex;align-items:center;justify-content:space-between;gap:5px}b{font-size:19px}small{font-size:12px;color:#dbc4a1}.items img{width:31px;height:28px;object-fit:cover;object-position:15%;border-radius:4px}.items span{display:flex;align-items:center;gap:4px;font-weight:bold}hr{margin:6px 0;border:1px solid #080706;height:8px;background:linear-gradient(90deg,#e5ad51 68.33%,#110f0d 0)}#view{height:clamp(280px,100dvh - 326px,520px);background:url(assets/scene.webp) 31% center/cover}section{padding:15px}h2{margin:0 0 13px;font-size:21px}article{margin:10px 0}#open{width:100%;margin-top:6px}footer{display:grid;grid-template-columns:repeat(7,1fr);padding:4px;gap:2px}footer img{width:100%;display:block}footer button{padding:0;border:0}dialog{width:min(96%,470px);color:inherit;padding:0;background:#211b16;border:3px ridge #a47c51;border-radius:7px}dialog::backdrop{background:#090604cc}dialog header{justify-content:space-between}figure{margin:0;display:grid;grid-template-columns:46% 54%;align-items:center;background:linear-gradient(90deg,#6f432a,#211b16 57%)}#hero{width:100%;display:block}address{font-style:normal;padding:8px}address article{margin:0 0 5px}strong{font-size:20px;color:#ecbc71}address button{width:36px;height:36px;padding:0;font-size:22px}p{margin:0 0 13px;color:#d1bda2;font-size:12px}#save{flex:1;background:linear-gradient(#73502d,#392717)}output{font-weight:bold;color:#ffd079}#note{display:block;margin:6px 0 0;font-size:13px} @media(max-width:365px){address{font-size:12px}strong{font-size:16px}address button{width:30px}p{font-size:11px;margin-bottom:6px}}
+
+#panel{width:100vw;height:100dvh;min-height:510px;position:relative;overflow:hidden;background:#201716;isolation:isolate}
+#art,#sky{position:absolute;inset:0;pointer-events:none}
+#art{background:var(--pic) center/cover;transition:filter .7s}
+#art:before{content:'';position:absolute;inset:0;backdrop-filter:blur(16px)}
+#hero{position:absolute;height:min(81%,154vw);width:auto;top:50%;left:29%;transform:translate(-48%,-50%);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 84%,transparent)}
+#sky{background:linear-gradient(#100e0c 0%,#18110c 9%,transparent 16%,transparent 82%,#100d0b 91%),linear-gradient(90deg,transparent 46%,#100c098c)}
+.night #art{filter:brightness(.61) saturate(.6) hue-rotate(195deg)}
+#top,#bar{position:absolute;width:100%;padding:0 4%;left:0}
+#top{top:max(1.5%,env(safe-area-inset-top));display:flex;align-items:center;justify-content:space-between}
+#top b{font: bold 23px Georgia}#top small{color:#ffc879;font-weight:bold}
+#bar{bottom:max(1%,env(safe-area-inset-bottom));text-align:center}
+#bar article{margin:6px 0}#bar button{min-height:42px}
+#state{display:block;color:#ffe5ba;text-shadow:0 1px 3px black}
+#rail{position:absolute;right:0;top:47%;transform:translateY(-50%);width:clamp(134px,40%,250px);padding:14px 10px;background:linear-gradient(105deg,#1b1511e6,#100e0cef);border-block:1px solid #aa7949;border-left:3px ridge #946338;font-size:14px}
+h3{font:bold 15px Georgia;margin:0;color:#ffda99}
+address{padding:0}address article{display:grid;grid-template-columns:1fr 42px;gap:2px;margin:12px 0 3px;border-top:1px solid #70553a;padding-top:10px}
+address button{grid-column:2;grid-row:1/3;width:42px;height:42px}
+strong{font-size:23px}p{margin:0;font-size:12px}#rail div{margin-top:14px;border-top:1px solid #70553a;padding-top:10px}output{float:right}
+.pin{position:absolute;left:2%;border-radius:50%;width:44px;height:44px;font:24px Arial;padding:0;background:#1f160cb0;border-color:#ffc873;box-shadow:0 0 16px #faaa4066}
+.pin{left:auto;right:12%}#sun{top:12%}#trail{bottom:18%}@media(max-height:680px){.pin{top:8.8% !important;bottom:auto}#sun{right:20%}#trail{right:4%}#rail{top:49%}}
+@media(max-height:650px){#hero{height:76%}#rail{padding:9px}address article{margin-top:6px;padding-top:5px}#bar{bottom:0}#state{font-size:11px}}
+@media(min-aspect-ratio:4/5){#hero{left:36%}#rail{right:6%}}
+ 
+#panel{min-height:0;height:100vh;height:100dvh;--pic:url(assets/kai.png)}
+#art:before{-webkit-backdrop-filter:blur(16px)}
+#hero{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 84%,transparent)}
+#rail{max-height:calc(100% - 225px);overflow:auto}
+#bar button,#top button,address button{min-height:44px}
+#state{font-size:12px}
+button{touch-action:manipulation}
+@media(max-height:740px){
+ #top{top:5px}#top b{font-size:19px}
+ #panel .pin{top:55px!important;bottom:auto}
+ #sun{right:23%}#trail{right:5%}
+ #rail{top:102px;bottom:85px;transform:none;max-height:none;padding:8px}
+ address article{margin:5px 0 2px;padding-top:4px}
+ #rail div{margin-top:5px;padding-top:4px}
+ #hero{height:min(74%,147vw);top:47%}
+ #bar{bottom:0}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #rail{top:54px;bottom:5px;right:2%;width:44%}
+ #bar{width:53%;padding:0 1%}
+ #top b{font-size:17px}
+ #panel .pin{left:2%}
+ #panel #trail{top:110px!important}
+ #hero{height:68%;left:30%}
+ address article{display:flex;justify-content:space-between;margin:2px 0;padding:0}
+ address p{display:none}
+}
+</style>
+<div id=panel>
+<div id=art><img src="assets/kai.png" id=hero alt="Кай Уокер в пустыне"></div>
+<div id=sky></div>
+<div id=top><button id=close>‹ Мотель</button><b>Кай Уокер</b><small>УР. 4</small></div>
+<div id=rail><h3>Характеристики</h3><address></address><div>Очки <output></output></div></div>
+<button class=pin id=sun aria-label="Сменить освещение">☀</button>
+<button class=pin id=trail aria-label="Осмотреть землю">◎</button>
+<div id=bar><small id=state role=status></small><article><button id=reset>Сбросить</button><button id=save>Применить</button></article></div>
+</div>
+<script src="screen.js"></script></html>
